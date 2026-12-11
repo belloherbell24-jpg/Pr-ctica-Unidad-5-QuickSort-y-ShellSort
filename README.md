@@ -28,23 +28,6 @@ src/Estructuras_Lineales/Unidad05y06/
 └── ShellSort/
     ├── ShellSort.java
     └── Main.java
-Requisitos
-Java JDK 8 o superior
-Git
-Clonar
-git clone https://github.com/Lalis-707/QuickSort-ShellSort.git
-cd QuickSort-ShellSort/src
-Compilar
-javac Estructuras_Lineales/Unidad05y06/QuickSort/*.java
-javac Estructuras_Lineales/Unidad05y06/ShellSort/*.java
-Ejecutar
-java Estructuras_Lineales.Unidad05y06.QuickSort.Main
-java Estructuras_Lineales.Unidad05y06.ShellSort.Main
-Salida esperada
-QuickSort:
-
-==========ARREGLO ORIGINAL:==========
-[6, 1, 5, 8, 3, 2, 7, 4]
 
 ==========ARREGLO ORDENADO CON QUICKSORT:==========
 [1, 2, 3, 4, 5, 6, 7, 8]
